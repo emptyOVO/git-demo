@@ -1,3 +1,4 @@
 test
 featureA
 featureB
+feature b plus
